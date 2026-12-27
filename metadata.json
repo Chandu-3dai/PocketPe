@@ -1,0 +1,6 @@
+{
+  "name": "PocketPe",
+  "description": "Every Rupee, Under Control. Personal finance & expense tracker with budgets, savings goals, reports, calendar view, and cloud sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

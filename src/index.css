@@ -1,0 +1,222 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* Brand & Accent */
+  --color-deep-navy: #172554;
+  --color-teal: #14B8A6;
+  --color-purple: #8B5CF6;
+  --color-amber: #F59E0B;
+  --color-canvas-bg: #F8FAFC;
+  --color-success: #006B5F;
+  --color-on-success: #FFFFFF;
+  --color-success-container: #D1FAE5;
+  --color-on-success-container: #065F46;
+  --color-warning: #B45309;
+  --color-on-warning: #FFFFFF;
+  --color-warning-container: #FEF3C7;
+  --color-on-warning-container: #78350F;
+
+  /* Light Palette */
+  --color-light-primary: #172554;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #E0E7FF;
+  --color-light-on-primary-container: #071747;
+  --color-light-secondary: #006B5F;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #CCFBF1;
+  --color-light-on-secondary-container: #005048;
+  --color-light-tertiary: #5516BE;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #EDE9FE;
+  --color-light-on-tertiary-container: #3C0091;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+  --color-light-background: #F4F7FE;
+  --color-light-on-background: #0F172A;
+  --color-light-surface: #F4F7FE;
+  --color-light-surface-dim: #E2E8F0;
+  --color-light-surface-bright: #FFFFFF;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #EEF2FF;
+  --color-light-surface-container: #E8EDF7;
+  --color-light-surface-container-high: #E2E8F0;
+  --color-light-surface-container-highest: #CBD5E1;
+  --color-light-on-surface: #0F172A;
+  --color-light-surface-variant: #E2E8F0;
+  --color-light-on-surface-variant: #475569;
+  --color-light-outline: #64748B;
+  --color-light-outline-variant: #E2E8F0;
+  --color-light-inverse-surface: #1E293B;
+  --color-light-inverse-on-surface: #F8FAFC;
+  --color-light-inverse-primary: #B7C4FD;
+
+  /* Dark Palette */
+  --color-dark-primary: #B7C4FD;
+  --color-dark-on-primary: #172554;
+  --color-dark-primary-container: #202D5D;
+  --color-dark-on-primary-container: #DCE1FF;
+  --color-dark-secondary: #4FDBC8;
+  --color-dark-on-secondary: #003731;
+  --color-dark-secondary-container: #005048;
+  --color-dark-on-secondary-container: #71F8E4;
+  --color-dark-tertiary: #D0BCFF;
+  --color-dark-on-tertiary: #3C0091;
+  --color-dark-tertiary-container: #5516BE;
+  --color-dark-on-tertiary-container: #E9DDFF;
+  --color-dark-error: #FFB4AB;
+  --color-dark-on-error: #690005;
+  --color-dark-error-container: #93000A;
+  --color-dark-on-error-container: #FFDAD6;
+  --color-dark-background: #0F172A;
+  --color-dark-on-background: #E2E8F0;
+  --color-dark-surface: #0F172A;
+  --color-dark-surface-dim: #0B1120;
+  --color-dark-surface-bright: #334155;
+  --color-dark-surface-container-lowest: #1E293B;
+  --color-dark-surface-container-low: #1E293B;
+  --color-dark-surface-container: #273549;
+  --color-dark-surface-container-high: #334155;
+  --color-dark-surface-container-highest: #475569;
+  --color-dark-on-surface: #F1F5F9;
+  --color-dark-surface-variant: #334155;
+  --color-dark-on-surface-variant: #CBD5E1;
+  --color-dark-outline: #94A3B8;
+  --color-dark-outline-variant: #334155;
+  --color-dark-inverse-surface: #F8FAFC;
+  --color-dark-inverse-on-surface: #0F172A;
+  --color-dark-inverse-primary: #172554;
+
+  /* Typography */
+  --font-display: "Plus Jakarta Sans", sans-serif;
+  --font-headline: "Plus Jakarta Sans", sans-serif;
+  --font-title: "Plus Jakarta Sans", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --font-label: "Inter", sans-serif;
+  --font-mono: "Source Code Pro", monospace;
+
+  /* Radii */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+
+  /* Spacing tokens */
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 12px;
+  --spacing-gutter-lg: 16px;
+  --spacing-gutter-xl: 24px;
+  --spacing-section: 24px;
+  --spacing-page-margin: 16px;
+
+  /* Custom motion */
+  --transition-duration-state-change: 120ms;
+  --transition-duration-surface-enter: 240ms;
+  --transition-duration-surface-exit: 160ms;
+}
+
+@layer utilities {
+  .material-symbols-outlined {
+    display: inline-block;
+    width: 1em;
+    height: 1em;
+    line-height: 1 !important;
+    box-sizing: content-box;
+    overflow: hidden;
+    white-space: nowrap;
+    direction: ltr;
+    vertical-align: middle;
+    font-variation-settings: 'FILL' 1, 'wght' 500;
+  }
+  .material-symbols-outlined.outline-icon {
+    font-variation-settings: 'FILL' 0, 'wght' 400;
+  }
+  .text-display-lg {
+    font-size: 36px;
+    line-height: 42px;
+    letter-spacing: -0.5px;
+    font-weight: 800;
+  }
+  .text-display-lg-mobile {
+    font-size: 30px;
+    line-height: 36px;
+    letter-spacing: -0.5px;
+    font-weight: 800;
+  }
+  .text-headline-lg {
+    font-size: 24px;
+    line-height: 30px;
+    letter-spacing: -0.25px;
+    font-weight: 700;
+  }
+  .text-headline-md {
+    font-size: 20px;
+    line-height: 26px;
+    letter-spacing: -0.2px;
+    font-weight: 700;
+  }
+  .text-headline-sm {
+    font-size: 18px;
+    line-height: 24px;
+    letter-spacing: -0.1px;
+    font-weight: 700;
+  }
+  .text-title-md {
+    font-size: 16px;
+    line-height: 22px;
+    font-weight: 600;
+  }
+  .text-body-lg {
+    font-size: 15px;
+    line-height: 22px;
+    font-weight: 400;
+  }
+  .text-body-md {
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 400;
+  }
+  .text-body-sm {
+    font-size: 12px;
+    line-height: 16px;
+    letter-spacing: 0.1px;
+    font-weight: 400;
+  }
+  .text-label-lg {
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 0.1px;
+    font-weight: 600;
+  }
+  .text-label-md {
+    font-size: 12px;
+    line-height: 16px;
+    letter-spacing: 0.2px;
+    font-weight: 600;
+  }
+  .text-label-sm {
+    font-size: 12px;
+    line-height: 14px;
+    letter-spacing: 0.3px;
+    font-weight: 600;
+  }
+  .text-mono-sm {
+    font-size: 12px;
+    line-height: 16px;
+    font-weight: 500;
+  }
+}
+
+/* Smooth print styles for real PDF export */
+@media print {
+  body {
+    background: #FFFFFF !important;
+    color: #0F172A !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+}

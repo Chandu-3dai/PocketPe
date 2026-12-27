@@ -1,0 +1,256 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PocketPe — Onboarding</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="ea503b62eca947b8===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-navy': '#172554',
+        'teal': '#14B8A6',
+        'purple': '#8B5CF6',
+        'amber': '#F59E0B',
+        'canvas-bg': '#F8FAFC',
+        'success': '#006B5F',
+        'on-success': '#FFFFFF',
+        'success-container': '#D1FAE5',
+        'on-success-container': '#065F46',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#172554',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E0E7FF',
+        'light-on-primary-container': '#071747',
+        'light-secondary': '#006B5F',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#CCFBF1',
+        'light-on-secondary-container': '#005048',
+        'light-tertiary': '#5516BE',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#EDE9FE',
+        'light-on-tertiary-container': '#3C0091',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F4F7FE',
+        'light-on-background': '#0F172A',
+        'light-surface': '#F4F7FE',
+        'light-surface-dim': '#E2E8F0',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#EEF2FF',
+        'light-surface-container': '#E8EDF7',
+        'light-surface-container-high': '#E2E8F0',
+        'light-surface-container-highest': '#CBD5E1',
+        'light-on-surface': '#0F172A',
+        'light-surface-variant': '#E2E8F0',
+        'light-on-surface-variant': '#475569',
+        'light-outline': '#64748B',
+        'light-outline-variant': '#E2E8F0',
+        'light-inverse-surface': '#1E293B',
+        'light-inverse-on-surface': '#F8FAFC',
+        'light-inverse-primary': '#B7C4FD',
+        'dark-primary': '#B7C4FD',
+        'dark-on-primary': '#172554',
+        'dark-primary-container': '#202D5D',
+        'dark-on-primary-container': '#DCE1FF',
+        'dark-secondary': '#4FDBC8',
+        'dark-on-secondary': '#003731',
+        'dark-secondary-container': '#005048',
+        'dark-on-secondary-container': '#71F8E4',
+        'dark-tertiary': '#D0BCFF',
+        'dark-on-tertiary': '#3C0091',
+        'dark-tertiary-container': '#5516BE',
+        'dark-on-tertiary-container': '#E9DDFF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0F172A',
+        'dark-on-background': '#E2E8F0',
+        'dark-surface': '#0F172A',
+        'dark-surface-dim': '#0B1120',
+        'dark-surface-bright': '#334155',
+        'dark-surface-container-lowest': '#1E293B',
+        'dark-surface-container-low': '#1E293B',
+        'dark-surface-container': '#273549',
+        'dark-surface-container-high': '#334155',
+        'dark-surface-container-highest': '#475569',
+        'dark-on-surface': '#F1F5F9',
+        'dark-surface-variant': '#334155',
+        'dark-on-surface-variant': '#CBD5E1',
+        'dark-outline': '#94A3B8',
+        'dark-outline-variant': '#334155',
+        'dark-inverse-surface': '#F8FAFC',
+        'dark-inverse-on-surface': '#0F172A',
+        'dark-inverse-primary': '#172554',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; font-variation-settings: 'FILL' 1, 'wght' 500; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface dark:bg-dark-surface-dim text-light-on-surface dark:text-dark-on-surface font-body antialiased">
+  <main class="min-h-screen w-full max-w-[430px] mx-auto bg-gradient-to-b from-light-surface via-light-surface-container-low to-light-surface dark:from-dark-surface-dim dark:via-dark-surface dark:to-deep-navy flex flex-col justify-between px-page-margin py-gutter-xl">
+    <header class="flex items-center justify-between">
+      <div class="flex items-center gap-gutter-sm">
+        <span class="w-8 h-8 rounded-md bg-gradient-to-br from-teal to-purple text-white inline-flex items-center justify-center shadow-sm ring-1 ring-white/15">
+          <span class="material-symbols-outlined text-[18px]">account_balance_wallet</span>
+        </span>
+        <span class="font-headline font-bold tracking-tight text-title-md text-light-on-surface dark:text-white" data-design-text-token="title-md">PocketPe</span>
+      </div>
+      <a href="../login/Login.html" class="px-3 py-1.5 rounded-full text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-low">
+        <span class="font-label text-label-md" data-design-text-token="label-md">Skip</span>
+      </a>
+    </header>
+
+    <section class="flex flex-col items-center text-center gap-gutter-xl my-auto py-gutter-lg">
+      <div id="slide-0" class="w-full flex flex-col items-center gap-gutter-xl">
+        <div class="w-full max-w-[300px] aspect-[4/3] rounded-xl overflow-hidden bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest shadow-sm border border-light-outline-variant/50 dark:border-dark-outline-variant/50">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBXxFeNk5vSA-tZzXeaES4HIPP_yElak_l11kV3eOhWyNpKH7zzQnIU0IQzxrYkR-IV9jljuGDTSSU6P_kFsuHD23bqEZ-Ps6JKE1xi8g_h_4BXkVt5AV7f86QJEJzw4wDySo_15YfBGXYsHhicZbu-Aa2zVLNzpuwB2Km67oL9U6mgOZGiQMtObaiI0rvlBicUKDA2EPuzIcoIrE_Fmf0MSQAYWwftggwn6kZB9vGlD5ssV6CQjN4_tJc" alt="Track your daily expenses across Indian categories" class="w-full h-full object-cover" data-stitch-original-src="124c72a72cb7bc42===../../images/onboarding_track.jpg">
+        </div>
+        <div class="flex flex-col gap-gutter-sm px-gutter-sm">
+          <span class="mx-auto px-3 py-1 rounded-full bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-on-secondary-container font-label text-label-sm" data-design-text-token="label-sm">Step 1 of 3</span>
+          <h1 class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface text-balance" data-design-text-token="headline-lg">Track Your Expenses</h1>
+          <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">Log every UPI payment, card swipe, and cash spend in seconds with smart Indian categories.</p>
+        </div>
+      </div>
+
+      <div id="slide-1" class="w-full flex flex-col items-center gap-gutter-xl hidden">
+        <div class="w-full max-w-[300px] aspect-[4/3] rounded-xl overflow-hidden bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest shadow-sm border border-light-outline-variant/50 dark:border-dark-outline-variant/50">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCK7_sDS6FFt0XgpfcRQxxW_xh6GQORuor__h1hmyJF6ZK55QdKXg9Z7fY56x0Vw7NbSuNf9rJVyyEf1bau3YaGSKtGKhb5neIxaPEhJBs60WRsjoXZMG8UOoMpklUnjx4RzJNl_1I6YO2eN6y8VtJHxEamUGr_KTwoY_92Y3z-lwhLTwg0CRfXL6251SxBLQt-wBRahO-OwRdtTBg5BX2uWWScGjOLBcwaVC2xvdscA44NLOu3QWaBcIMcwQ9i" alt="Understand your money with charts and insights" class="w-full h-full object-cover" data-stitch-original-src="735203a1f0476a55===../../images/onboarding_understand.jpg">
+        </div>
+        <div class="flex flex-col gap-gutter-sm px-gutter-sm">
+          <span class="mx-auto px-3 py-1 rounded-full bg-light-tertiary-container dark:bg-dark-tertiary-container text-light-on-tertiary-container dark:text-dark-on-tertiary-container font-label text-label-sm" data-design-text-token="label-sm">Step 2 of 3</span>
+          <h1 class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface text-balance" data-design-text-token="headline-lg">Understand Your Money</h1>
+          <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">Spot weekly and monthly spending patterns with clear income vs expense charts in ₹.</p>
+        </div>
+      </div>
+
+      <div id="slide-2" class="w-full flex flex-col items-center gap-gutter-xl hidden">
+        <div class="w-full max-w-[300px] aspect-[4/3] rounded-xl overflow-hidden bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest shadow-sm border border-light-outline-variant/50 dark:border-dark-outline-variant/50">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCpFfOdDz7_s478it1dVDn7PlOmr5V4Q6aogFAVsJmQLGw91zyxTX0Amd-aCu01AFQgmLDPz84AOCCHVMvZVRSU3IN1QTIbUtmBeNtA0G2zRWG6ZIV1OVyWLBhCW72VFepSmJUKDpkrcOK0m7hBfzdD9lFT3dSKdv70fGOM62rc6wWEig1cFyKbszaS2iQ9eX2xk09n6NO_OQaA1tfl8Uw117b35kCUiNgZrUhcLLTlrMpWEP9qYXUiapQa" alt="Build better saving habits and reach goals" class="w-full h-full object-cover" data-stitch-original-src="441af40a326ef0e7===../../images/onboarding_habits.jpg">
+        </div>
+        <div class="flex flex-col gap-gutter-sm px-gutter-sm">
+          <span class="mx-auto px-3 py-1 rounded-full bg-warning-container dark:bg-amber/20 text-on-warning-container dark:text-amber font-label text-label-sm" data-design-text-token="label-sm">Step 3 of 3</span>
+          <h1 class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface text-balance" data-design-text-token="headline-lg">Build Better Habits</h1>
+          <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">Set category budgets, get gentle alerts before overspending, and grow your savings goals.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="flex flex-col gap-gutter-lg">
+      <div class="flex items-center justify-center gap-2" role="tablist" aria-label="Onboarding steps">
+        <button type="button" onclick="goSlide(0)" id="dot-0" aria-label="Slide 1" class="w-7 h-2 rounded-full bg-light-primary dark:bg-dark-primary transition-colors duration-state-change"></button>
+        <button type="button" onclick="goSlide(1)" id="dot-1" aria-label="Slide 2" class="w-2 h-2 rounded-full bg-light-outline-variant dark:bg-dark-outline-variant transition-colors duration-state-change"></button>
+        <button type="button" onclick="goSlide(2)" id="dot-2" aria-label="Slide 3" class="w-2 h-2 rounded-full bg-light-outline-variant dark:bg-dark-outline-variant transition-colors duration-state-change"></button>
+      </div>
+
+      <div class="flex items-center gap-gutter-md">
+        <button type="button" id="prev-btn" onclick="prevSlide()" class="hidden px-4 py-2.5 rounded-md bg-light-surface-container-low dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface">
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Back</span>
+        </button>
+        <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" id="next-btn" onclick="nextSlide()" class="flex-1 inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-md bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary shadow-sm hover:opacity-95 active:scale-[0.98] transition-transform duration-state-change">
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Next</span>
+          <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+        </button>
+        <a id="start-link" href="../login/Login.html" class="hidden flex-1 inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-md bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary shadow-sm hover:opacity-95 active:scale-[0.98] transition-transform duration-state-change">
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Get Started</span>
+          <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+        </a>
+      </div>
+    </footer>
+  </main>
+  <script>
+    try { if (localStorage.getItem('paisatrack_theme') === 'light') document.documentElement.classList.remove('dark'); } catch (e) {}
+    let current = 0;
+    function goSlide(idx) {
+      current = idx;
+      for (let i = 0; i < 3; i++) {
+        document.getElementById('slide-' + i).classList.toggle('hidden', i !== idx);
+        const dot = document.getElementById('dot-' + i);
+        dot.className = i === idx
+          ? 'w-7 h-2 rounded-full bg-light-primary dark:bg-dark-primary transition-colors duration-state-change'
+          : 'w-2 h-2 rounded-full bg-light-outline-variant dark:bg-dark-outline-variant transition-colors duration-state-change';
+      }
+      document.getElementById('prev-btn').classList.toggle('hidden', idx === 0);
+      document.getElementById('next-btn').classList.toggle('hidden', idx === 2);
+      document.getElementById('start-link').classList.toggle('hidden', idx !== 2);
+    }
+    function nextSlide() {
+      if (current < 2) goSlide(current + 1);
+    }
+    function prevSlide() {
+      if (current > 0) goSlide(current - 1);
+    }
+  </script>
+
+
+</body></html>
